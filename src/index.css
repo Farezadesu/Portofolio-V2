@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================================================================
+   LIGHT MODE (default: :root)
+   ========================================================================= */
+:root {
+  --background: #f8f8f8;
+  --foreground: #ffffff;
+  --thirdary: #cdcbcb;
+  --text-primary: #111111;
+  --text-secondary: #666666;
+  --button-hover: #e2e2e2;
+  --button-hero: #111111;
+  --button-hero-hover: #333333;
+  --quick-stats-bg: #ffffff;
+  --bg-project-card: #ffffff;
+  --text-project-card: #f8f8f8;
+}
+
+/* =========================================================================
+   DARK MODE (.dark class on <html>)
+   ========================================================================= */
+.dark {
+  --background: #000000;
+  --foreground: #0d0d0d;
+  --thirdary: #dcdcdc;
+  --text-primary: #e8e8e8;
+  --text-secondary: #888888;
+  --button-hover: #1a1a1a;
+  --button-hero: #f0f0f0;
+  --button-hero-hover: #d0d0d0;
+  --quick-stats-bg: #0d0d0d;
+  --bg-project-card: #0d0d0d;
+  --text-project-card: #000000;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--text-primary);
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  /* Smooth theme transitions on all elements */
+  *, *::before, *::after {
+    transition-property: background-color, border-color, color, fill, stroke;
+    transition-timing-function: ease;
+    transition-duration: 200ms;
+  }
+
+  /* But don't transition transform/opacity/etc for animation perf */
+  .no-theme-transition {
+    transition: none;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--background);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--thirdary);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--button-hover);
+  }
+}
+
