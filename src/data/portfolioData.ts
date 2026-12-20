@@ -146,7 +146,7 @@ export const portfolioData: PortfolioData = {
       period: "2022 - PRESENT",
       role: "Member",
       company: "IMPHNEN",
-      description: "Kerja Malas-Malasan, Hasil Memuaskan",
+      description: "Work lazily, deliver satisfactorily. Actively engaging in community discussions on programming concepts, developer productivity, and modern web technologies.",
     },
     {
       period: "2025 - PRESENT",
