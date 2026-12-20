@@ -89,7 +89,7 @@ export const portfolioData: PortfolioData = {
       "Software Developer",
       "Node.js & React Specialist",
     ],
-    bio: ""Hi! I love coding and experimenting with new ideas. For me, every line of code is a way to bring something useful and cool to the digital world.",
+    bio: "Hi! I love coding and experimenting with new ideas. For me, every line of code is a way to bring something useful and cool to the digital world.",
     cvUrl: "#",
     heroImage: "/images/profile.jpg",
     aboutImage: "/images/hero.jpeg",
