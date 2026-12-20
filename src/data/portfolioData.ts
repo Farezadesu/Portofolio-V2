@@ -126,7 +126,7 @@ export const portfolioData: PortfolioData = {
   experiences: [
     {
       period: "2025 - PRESENT",
-      role: "Full Stack Web Developer Intern",
+      role: "Full Stack Web Developer",
       company: "Freelance",
       description: "Engineered and deployed custom responsive web applications for multiple clients using modern full-stack frameworks. Led technical discovery sessions to translate business requirements into functional architecture, and implemented end-to-end development practices optimizing performance and scalability across Linux servers.",
     },
