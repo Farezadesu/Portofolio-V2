@@ -89,13 +89,13 @@ export const portfolioData: PortfolioData = {
       "Software Developer",
       "Node.js & React Specialist",
     ],
-    bio: "Halo! Saya suka ngoding dan bereksperimen dengan ide-ide baru. Bagi saya, setiap baris kode adalah cara untuk menghadirkan sesuatu yang bermanfaat dan keren di dunia digital.",
+    bio: ""Hi! I love coding and experimenting with new ideas. For me, every line of code is a way to bring something useful and cool to the digital world.",
     cvUrl: "#",
     heroImage: "/images/profile.jpg",
     aboutImage: "/images/hero.jpeg",
     about: {
-      whoAmI: "Saya Full Stack Developer yang berpengalaman dalam merancang dan mengembangkan aplikasi web menggunakan Node.js, Express.js, Laravel, React, Next.js, TypeScript, Prisma, dan MySQL. Saya terampil dalam membangun REST APIs, mengintegrasikan layanan pihak ketiga, dan sistem otomatisasi.",
-      approach: "Saya berkomitmen untuk memberikan solusi yang efisien, mudah dikelola, dan skalabel melalui praktik terbaik pengembangan perangkat lunak (best software development practices).",
+      whoAmI: "I am a Full Stack Developer experienced in designing and developing web applications using Node.js, Express.js, Laravel, React, Next.js, TypeScript, Prisma, and MySQL. I am skilled in building REST APIs, integrating third-party services, and developing automation systems.",
+      approach: "I am committed to delivering efficient, maintainable, and scalable solutions through software development best practices.",
     },
     details: {
       placeOfBirth: "Magelang, Indonesia",
@@ -126,19 +126,19 @@ export const portfolioData: PortfolioData = {
   experiences: [
     {
       period: "2025 - PRESENT",
-      role: "Full Stack Web Developer",
+      role: "Full Stack Web Developer Intern",
       company: "Freelance",
       description: "Engineered and deployed custom responsive web applications for multiple clients using modern full-stack frameworks. Led technical discovery sessions to translate business requirements into functional architecture, and implemented end-to-end development practices optimizing performance and scalability across Linux servers.",
     },
     {
       period: "2023 - 2024",
-      role: "IT & Web Developer",
+      role: "IT & Web Developer Intern",
       company: "Aether DevStudio",
       description: "Served as an operator for the CTRL-Z event, ensuring smooth technical execution. Developed a web-based application for the organization using React.",
     },
     {
       period: "2022 - 2023",
-      role: "Photography, Videography & Web Developer",
+      role: "Photography, Videography & Web Developer Intern",
       company: "Eksotika Visual",
       description: "Operated professional camera equipment for campus broadcasting and media production. Developed a custom web platform for EKSOTIKA VISUAL using React.js for the frontend, alongside Bun and Prisma ORM for the backend.",
     },
@@ -150,7 +150,7 @@ export const portfolioData: PortfolioData = {
     },
     {
       period: "2025 - PRESENT",
-      role: "Intern",
+      role: "Workshop",
       company: "Google Developer Groups",
       description: "Maintained digital broadcasting infrastructure and IT operation systems to ensure uninterrupted media production. Resolved technical hardware and network troubleshooting tasks to minimize system downtime during live broadcasts.",
     },
